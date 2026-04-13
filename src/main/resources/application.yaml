@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: setup_be_microservice_for_springboot
